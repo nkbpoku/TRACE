@@ -36,7 +36,7 @@ e4e1816c4fe538ec8e097ee201c3180dc32c3ff62b7630662d58c8e174e27d66  ./modules/repo
 4119c869b0f4ae8a3d9ba57147a6c9ef0fd4d8bc03b1aa3f2e0c20917aaaebe9  ./modules/version_inspector.py
 5df46a9db4ed12c10dfb77cc5b809e563306694c3bd15bfeef2c9659c4cb8dbf  ./modules/version.py
 3317b4ed476b138f586bfaffcfdf9e12c8d4b2e20a1535c33c3f21db9f2a0b82  ./modules/wal.py
-0414f83364a88f99b9cff9760df22003230efbea7e14cafadc9c45e2df62829d  ./README.md
+dc47cad2ee97cf004d57a04f04111ddd700da852bbf9dac18f4f4aa3dfc18a31  ./README.md
 766e64f23a28c0bbb2cf9d082a0a2da1889a3e77de05ff96ae8c056f535a0109  ./screenshots/TRACE v0.4 01 - Local Case Overview (Synthetic).png
 0a0c023ef847ed69c69cccc746dd78d17b2ffc9ec83b706bca6514210a71712e  ./screenshots/TRACE v0.4 02 - Artefact Correlation (Synthetic).png
 0605b8f540c108972a985ac537e15987e54b4e374a5d2df0fe55d9b592031aeb  ./screenshots/TRACE v0.4 04 - Cloud Dashboard (Synthetic).png
