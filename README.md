@@ -1,6 +1,13 @@
 # TRACE
 ### Tool for Reconstructing AI Chat Evidence
 
+![Version](https://img.shields.io/badge/version-0.4.0--dev-blue)
+![Python](https://img.shields.io/badge/language-Python-3776AB)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Status](https://img.shields.io/badge/status-Research%20Prototype-orange)
+![Integrity](https://img.shields.io/badge/integrity-SHA--256-green)
+![Validation](https://img.shields.io/badge/validation-Partial-yellow)
+
 TRACE is a Python-based digital forensic research prototype developed to examine AI conversation evidence, reconstruct available conversation activity and investigate evidence persistence following deletion.
 
 The project was developed as part of research into the digital forensic analysis of Open WebUI and AI conversation data.
@@ -113,6 +120,14 @@ For responsible forensic practice:
 - Independently verify important findings.
 - Examine only evidence you are authorised to access.
 
+Private conversations, personal account exports and sensitive forensic evidence should not be shared through public repository issues.
+
+## Research Validation
+
+Earlier versions of TRACE passed 122 documented regression checks across Windows and Ubuntu. Performance optimisation achieved an approximately 11.9-fold speedup within the tested workload.
+
+The current version, v0.4.0-dev, remains partially validated and requires further independent testing.
+
 ## Limitations
 
 TRACE is a research prototype and is not a validated commercial forensic product or a replacement for established forensic procedures.
@@ -126,12 +141,15 @@ Further testing and independent validation are required.
 ## Repository Structure
 
     TRACE/
-    ├── assets/       Supporting project assets
-    ├── modules/      Python forensic analysis modules
-    ├── demo/        Interactive HTML demonstration
-    ├── LICENSE       MIT licence
-    ├── README.md     Project documentation
-    └── trace.py      Main application entry point
+    ├── assets/          Supporting project assets
+    ├── demo/            Interactive HTML demonstration
+    ├── modules/         Python forensic analysis modules
+    ├── screenshots/     Interface screenshots
+    ├── .gitignore       Git exclusion configuration
+    ├── LICENSE          MIT licence
+    ├── README.md        Project documentation
+    ├── SHA256SUMS.txt   File integrity manifest
+    └── trace.py         Main application entry point
 
 ## Licence
 
